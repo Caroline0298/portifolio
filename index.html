@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caroline Figueira — Desenvolvedora de Software</title>
+  <meta name="description" content="Portfólio pessoal — projetos, stack e contato.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">~/<span id="nav-name">Caroline Figueira</span></div>
+    <div class="nav-links">
+      <a href="#sobre">sobre</a>
+      <a href="#skills">skills</a>
+      <a href="#projetos">projetos</a>
+      <a href="#contato">contato</a>
+    </div>
+    <div class="nav-status"><span class="dot-live"></span> <span id="nav-availability">disponível</span></div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="terminal" aria-hidden="true">
+      <div class="terminal-bar">
+        <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+        <span class="terminal-title">zsh — ~/portfolio</span>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-line"><span class="prompt">$</span> whoami</div>
+        <div class="terminal-output" id="typed-output"></div><span class="cursor"></span>
+      </div>
+    </div>
+
+    <div class="hero-main">
+      <h1>Caroline Figueira</h1>
+      <div class="hero-role" id="hero-role">Desenvolvedor(a) Full-Stack</div>
+      <p class="hero-tagline" id="hero-tagline">
+        Eu construo produtos digitais com código limpo, atenção a detalhes
+        e um carinho especial por boas interfaces.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+        <a class="btn btn-ghost" href="#contato">Falar comigo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section wrap" id="sobre" data-reveal>
+    <div class="section-head">
+      <div class="eyebrow">sobre</div>
+      <h2>Quem escreveu este código</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-bio" id="about-bio"></div>
+      <div class="stats" id="stats-grid"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section wrap" id="skills" data-reveal>
+    <div class="section-head">
+      <div class="eyebrow">stack</div>
+      <h2>ls -la ./stack</h2>
+      <p>Ferramentas e linguagens que uso no dia a dia.</p>
+    </div>
+    <div class="skills-term">
+      <div class="terminal-bar">
+        <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+        <span class="terminal-title">stack.json</span>
+      </div>
+      <div class="skills-body" id="skills-body"></div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section wrap" id="projetos" data-reveal>
+    <div class="section-head">
+      <div class="eyebrow">projetos</div>
+      <h2>git log --oneline</h2>
+      <p>Uma seleção de trabalhos recentes. Cada um com seu próprio commit.</p>
+    </div>
+    <div class="projects-grid" id="projects-grid"></div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section wrap" id="contato" data-reveal style="border-bottom:none;">
+    <div class="contact-box">
+      <div>
+        <div class="contact-prompt"><span class="prompt">$</span> contato <span class="cmd">--enviar</span></div>
+        <div class="contact-sub">Aberto a oportunidades, freelas e boas conversas sobre código.</div>
+      </div>
+      <div class="social-row" id="social-row"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div id="footer-text">© 2026 Caroline Figueira — construído com HTML, CSS e JS puro.</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
